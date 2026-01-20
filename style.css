@@ -1,0 +1,106 @@
+/* ===============================
+   Global Styles (Cascading)
+   =============================== */
+
+* {
+    box-sizing: border-box; /* Ensures padding & border included in width */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ===============================
+   Header & Navigation
+   =============================== */
+
+.site-header {
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 2px solid #ddd;
+}
+
+/* Flexbox: aligns image and name horizontally */
+.profile-header {
+    display: flex;              /* Enables Flexbox */
+    align-items: center;        /* Vertically centers items */
+    gap: 15px;                  /* Space between items */
+    margin-bottom: 15px;
+}
+
+/* Profile image styling */
+.profile-image {
+    width: 100px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+}
+
+/* Navigation bar */
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;              /* Horizontal nav */
+    gap: 20px;
+    flex-wrap: wrap;            /* Moves items to next line on small screens */
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: bold;
+}
+
+/* ===============================
+   Main Content
+   =============================== */
+
+.main-content {
+    padding: 20px;
+}
+
+/* Reusable section class */
+.content-section {
+    background-color: #ffffff;
+    padding: 20px;              /* Padding: inside spacing */
+    margin-bottom: 20px;        /* Margin: outside spacing */
+    border: 1px solid #ddd;     /* Visualize box model */
+    border-radius: 6px;
+}
+
+/* ===============================
+   Flexbox Cards (Skills)
+   =============================== */
+
+.card-container {
+    display: flex;              /* Enables Flexbox layout */
+    flex-wrap: wrap;            /* Allows wrapping on small screens */
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* Individual skill cards */
+.card {
+    background-color: #eaf4ff;
+    padding: 15px;
+    border: 1px solid #bcd;
+    border-radius: 4px;
+
+    flex: 1 1 200px;            /* Flexible width, minimum 200px */
+}
+
+/* ===============================
+   Footer
+   =============================== */
+
+.site-footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ffffff;
+    border-top: 2px solid #ddd;
+}
